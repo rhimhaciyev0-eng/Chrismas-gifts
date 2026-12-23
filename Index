@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Christmas Gift: Patch Notes</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #143628;
+      color: #f9f5ec;
+      font-family: system-ui, -apple-system, sans-serif;
+      padding: 24px;
+    }
+    .card {
+      max-width: 520px;
+      width: 100%;
+      background: #fffdf7;
+      color: #1f2933;
+      border: 6px solid #9e2a2b;
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    h1 { margin: 0 0 8px; font-size: 1.5rem; color: #9e2a2b; }
+    .meta { font-size: 0.9rem; color: #4b5563; margin-bottom: 18px; }
+    h2 { font-size: 1rem; margin: 18px 0 6px; color: #143628; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin: 6px 0; }
+    .signoff { margin-top: 22px; font-weight: 600; color: #9e2a2b; }
+    button {
+      margin-top: 16px;
+      background: #9e2a2b;
+      color: #fff;
+      border: 0;
+      border-radius: 8px;
+      padding: 10px 16px;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎄 CHRISTMAS GIFT: Patch Notes 🎄</h1>
+    <div class="meta">Status: Delivered (100% digital, zero wrapping paper required)</div>
+    <button id="openBtn" type="button">Open Gift</button>
+    <div id="notes" class="hidden">
+      <h2>✨ New Features</h2>
+      <ul>
+        <li>Unlocked permanent bragging rights for surviving this year's chats.</li>
+        <li>Added 1x Free "I am right" Voucher (redeemable at any time, no expiry).</li>
+        <li>Upgraded humor compatibility (results may vary).</li>
+      </ul>
+      <h2>🐛 Bug Fixes</h2>
+      <ul>
+        <li>Fixed a critical issue where both of us promised a digital gift and neither of us had a real one ready.</li>
+        <li>Resolved minor lag in replying to messages.</li>
+      </ul>
+      <h2>Known Issues</h2>
+      <ul>
+        <li>Still no idea what your "digital thing I can see every time" actually is.</li>
+      </ul>
+      <div class="signoff">Merry Christmas!</div>
+    </div>
+  </div>
+  <script>
+    const btn = document.getElementById("openBtn");
+    const notes = document.getElementById("notes");
+    btn.addEventListener("click", () => {
+      notes.classList.toggle("hidden");
+      btn.textContent = notes.classList.contains("hidden") ? "Open Gift" : "Wrap Back Up";
+    });
+  </script>
+</body>
+</html>
